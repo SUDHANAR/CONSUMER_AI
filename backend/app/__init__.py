@@ -1,0 +1,1 @@
+"""ConsumerGuard AI backend package."""
